@@ -20,7 +20,7 @@
 <body>
 <main>
 <h1>Politique de confidentialité</h1>
-<p class="date">Application StreamOne pour téléphone Android — dernière mise à jour : 9 décembre 2026</p>
+<p class="date">Application StreamOne pour téléphone Android — dernière mise à jour : 11 décembre 2026</p>
 
 <div class="box">
 <strong>En bref :</strong> StreamOne ne collecte, ne vend et ne partage aucune donnée personnelle.
@@ -41,16 +41,22 @@ vous ajoutez vos propres playlists (Xtream Codes ou M3U), fournies par un servic
 </ul>
 <p>Ces données ne sont pas copiées par la sauvegarde automatique d'Android. Elles sont effacées si vous désinstallez
 l'application ou videz ses données ; vous pouvez aussi effacer l'historique, l'avancement et les favoris dans Réglages.</p>
+<p><strong>Sauvegarde de l'application</strong> (Réglages &gt; Sauvegarde, seulement si vous la faites) : un fichier entièrement chiffré
+avec un code que vous choisissez est enregistré sur le téléphone (dossier Téléchargements/StreamOne). Il n'est envoyé nulle part.</p>
 
 <h2>3. Connexions réseau</h2>
 <p>L'application se connecte uniquement aux serveurs que <strong>vous</strong> avez saisis (serveur Xtream ou lien M3U)
 pour lire les listes, les guides TV, les images et les vidéos. Ces serveurs appartiennent à votre fournisseur,
 dont la politique de confidentialité s'applique.</p>
+<p>Seulement si vous lancez le <strong>test de débit</strong> dans Réglages, l'application télécharge des données de test depuis un
+serveur public de Cloudflare (speed.cloudflare.com) ou d'OVH (proof.ovh.net) ; comme pour toute connexion, ce serveur voit l'adresse IP de votre connexion.</p>
+<p>Si vous choisissez un <strong>lecteur externe</strong> (VLC, MX Player…), le lien de la vidéo est transmis à cette application.</p>
 <p>Aucune donnée n'est envoyée au développeur de l'application.</p>
 
 <h2>4. Autorisations</h2>
 <ul>
   <li><strong>Internet</strong> : nécessaire pour lire vos playlists.</li>
+  <li><strong>Appareils du réseau local</strong> (Android 17 et plus) : demandée seulement si une de vos playlists pointe vers une adresse locale.</li>
   <li><strong>Notifications</strong> : uniquement pour les rappels de programmes que vous programmez vous-même. Vous pouvez la refuser.</li>
   <li><strong>Alarmes et rappels</strong> (facultatif) : pour que les rappels arrivent à la minute près.</li>
   <li><strong>Démarrage du téléphone</strong> : pour reprogrammer vos rappels après un redémarrage.</li>
@@ -68,8 +74,8 @@ Pour toute question : <a href="https://github.com/raptor936-coder/streamone-mobi
 <h2>Summary in English</h2>
 <p>StreamOne (Android phone app) does not collect, sell or share any personal data. There is no account, no advertising, no analytics and no tracking.
 Playlists, preferences and history stay on the phone (passwords are encrypted with the Android Keystore). The app only connects to the
-servers you enter. Permissions: Internet (to play your playlists), notifications and alarms (only for the programme reminders you set),
-and boot completed (to restore those reminders after a restart). Contact:
+servers you enter, and to a public test server (Cloudflare or OVH) only if you run the speed test in Settings. Backups are encrypted with your own code and stay on the phone. Permissions: Internet (to play your playlists), notifications and alarms (only for the programme reminders you set),
+boot completed (to restore those reminders after a restart), and local network access on Android 17+ only if a playlist points to a local address. Contact:
 <a href="https://github.com/raptor936-coder/streamone-mobile/issues">project issues page</a>.</p>
 </main>
 </body>
